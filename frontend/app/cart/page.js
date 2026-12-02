@@ -2,7 +2,6 @@ import RequireAuth from "@/components/auth/RequireAuth";
 import CartView from "@/components/shop/CartView";
 
 export const metadata = { title: "Your cart" };
-
 export default function CartPage() {
   return (
     <div>
